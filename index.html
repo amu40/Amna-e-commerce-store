@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeenat — Fine Jewellery | Luxury Gold &amp; Diamond Collections</title>
+<meta name="description" content="Zeenat Fine Jewellery — premium gold and diamond jewellery for the modern Pakistani bride. Shop necklaces, rings, bridal sets and more.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Zeenat — Fine Jewellery | Luxury Gold & Diamond Collections">
+<meta property="og:description" content="Zeenat Fine Jewellery — premium gold and diamond jewellery for the modern Pakistani bride. Shop necklaces, rings, bridal sets and more.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zeenat Fine Jewellery">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<div id="site-header"></div>
+
+<!-- HERO SLIDER -->
+<section class="hero-slider" id="heroSlider" style="padding:0;">
+  <div class="hero-slide active">
+    <div class="bg" style="background-image:url('Images/Gold/Head Crown/gold-red-crown.webp')"></div>
+    <div class="hero-slide-content container-xl">
+      <span class="eyebrow">New Season</span>
+      <h2>The Bridal<br>Edit 2026</h2>
+      <p>Hand-finished gold pieces designed for the mehndi, the baraat and every celebration in between.</p>
+      <a href="shop.html?category=set" class="btn-gold">Shop Bridal Sets</a>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <div class="bg" style="background-image:url('Images/Diamond/Head Crown/diamond-blue-crown.jpg')"></div>
+    <div class="hero-slide-content container-xl">
+      <span class="eyebrow">Diamond Edit</span>
+      <h2>Brilliance,<br>Redefined</h2>
+      <p>Rhodium-set diamond pieces that catch the light from every angle — made for the reception table.</p>
+      <a href="shop.html?material=Diamond" class="btn-gold">Explore Diamond</a>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <div class="bg" style="background-image:url('Images/Gold/Head Crown/gold-black-crown.webp')"></div>
+    <div class="hero-slide-content container-xl">
+      <span class="eyebrow">Limited Edition</span>
+      <h2>Crowned in<br>Gold</h2>
+      <p>Statement head jewellery, handcrafted for the bride who wants to be remembered.</p>
+      <a href="shop.html?category=crown" class="btn-gold">View Crowns</a>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <div class="bg" style="background-image:url('Images/Gold/Head Crown/gold-green-crown.webp')"></div>
+    <div class="hero-slide-content container-xl">
+      <span class="eyebrow">Heirloom Quality</span>
+      <h2>Made to Be<br>Passed Down</h2>
+      <p>Every piece hand-finished in our Karachi atelier and quality-checked before it reaches you.</p>
+      <a href="shop.html" class="btn-gold">Shop All Jewellery</a>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <div class="bg" style="background-image:url('Images/Diamond/Head Crown/diamond-red-crown.webp')"></div>
+    <div class="hero-slide-content container-xl">
+      <span class="eyebrow">Statement Pieces</span>
+      <h2>Ruby &amp;<br>Diamond</h2>
+      <p>Bold colour set in brilliant stonework — for the bride who wants to be unforgettable.</p>
+      <a href="shop.html?sale=1" class="btn-gold">Shop Flash Sale</a>
+    </div>
+  </div>
+  <button class="hero-nav hero-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <button class="hero-nav hero-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="hero-dots"></div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust-bar" style="padding:0;">
+  <div class="container-xl">
+    <div class="trust-bar-grid">
+      <div class="trust-item">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div><p class="t-title">Secure Checkout</p><p class="t-sub">256-bit encrypted payments</p></div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div><p class="t-title">Free Shipping</p><p class="t-sub">On orders above Rs 15,000</p></div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-rotate-left"></i>
+        <div><p class="t-title">7-Day Returns</p><p class="t-sub">Easy, no-questions returns</p></div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-award"></i>
+        <div><p class="t-title">Certified Quality</p><p class="t-sub">Hand-checked before dispatch</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section>
+  <div class="container-xl">
+    <div class="section-head">
+      <span class="eyebrow">Shop the Edit</span>
+      <h2 class="section-title">Shop by Category</h2>
+      <p class="section-sub">From everyday gold to statement bridal pieces — find the category built for the moment.</p>
+    </div>
+    <div class="cats-grid" id="catsGrid"></div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section class="bg-cream">
+  <div class="container-xl">
+    <div class="section-head">
+      <span class="eyebrow">Curated For You</span>
+      <h2 class="section-title">Featured Collections</h2>
+    </div>
+    <div class="grid-products" id="featuredGrid"></div>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS / BEST SELLERS / TRENDING TABS -->
+<section>
+  <div class="container-xl">
+    <div class="section-head">
+      <span class="eyebrow">This Week</span>
+      <h2 class="section-title">Discover More</h2>
+    </div>
+    <div class="tab-row" id="homeTabRow">
+      <button class="tab-btn active" data-target="newArrivalsGrid">New Arrivals</button>
+      <button class="tab-btn" data-target="bestSellersGrid">Best Sellers</button>
+      <button class="tab-btn" data-target="trendingGrid">Trending Now</button>
+    </div>
+    <div class="grid-products tab-panel" id="newArrivalsGrid" style="display:grid;"></div>
+    <div class="grid-products tab-panel" id="bestSellersGrid" style="display:none;"></div>
+    <div class="grid-products tab-panel" id="trendingGrid" style="display:none;"></div>
+  </div>
+</section>
+
+<!-- FLASH SALE -->
+<section class="bg-cream">
+  <div class="container-xl">
+    <div class="flash-banner">
+      <div>
+        <span class="eyebrow" style="color:var(--gold-pale);">Limited Time</span>
+        <h3>Flash Sale — Up to 40% Off</h3>
+      </div>
+      <div class="countdown" id="flashCountdown"></div>
+    </div>
+    <div class="grid-products" id="flashSaleGrid"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="bg-cream">
+  <div class="container-xl">
+    <div class="section-head">
+      <span class="eyebrow">Customer Love</span>
+      <h2 class="section-title">What Our Brides Say</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <span class="stars">★★★★★</span>
+        <p>Ordered the bridal set for my walima and it exceeded every expectation. The craftsmanship feels genuinely premium and it photographed beautifully.</p>
+        <div class="who">
+          <div class="review-avatar">A</div>
+          <div><p class="review-name">Ayesha Khan</p><p class="review-verified"><i class="fa-solid fa-circle-check"></i> Verified Buyer</p></div>
+        </div>
+      </div>
+      <div class="review-card reveal" style="--i:1">
+        <span class="stars">★★★★★</span>
+        <p>Fast delivery to Lahore and the packaging alone felt like a gift. The gold necklace is even better in person than in the photos.</p>
+        <div class="who">
+          <div class="review-avatar">S</div>
+          <div><p class="review-name">Sana Malik</p><p class="review-verified"><i class="fa-solid fa-circle-check"></i> Verified Buyer</p></div>
+        </div>
+      </div>
+      <div class="review-card reveal" style="--i:2">
+        <span class="stars">★★★★★</span>
+        <p>Customer service helped me pick the right size over chat and the ring fits perfectly. Will absolutely be ordering again for Eid.</p>
+        <div class="who">
+          <div class="review-avatar">H</div>
+          <div><p class="review-name">Hira Ahmed</p><p class="review-verified"><i class="fa-solid fa-circle-check"></i> Verified Buyer</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" style="padding:0;">
+  <div style="padding:90px 24px;">
+    <span class="eyebrow">Join The List</span>
+    <h2 class="section-title">Get 10% Off Your First Order</h2>
+    <p class="section-sub" style="margin-left:auto;margin-right:auto;">Subscribe for early access to new collections, styling edits and members-only offers.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+    </form>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section style="padding-bottom:0;">
+  <div class="section-head">
+    <span class="eyebrow">@zeenat.pk</span>
+    <h2 class="section-title">Follow Along</h2>
+  </div>
+  <div class="insta-grid" id="instaGrid"></div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="js/utils.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/products.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/wishlist.js"></script>
+<script src="js/search.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wishlist — Zeenat Fine Jewellery</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="View and manage the jewellery pieces you've saved to your Zeenat wishlist.">
+<meta property="og:title" content="Wishlist — Zeenat Fine Jewellery">
+<meta property="og:description" content="View and manage the jewellery pieces you've saved to your Zeenat wishlist.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zeenat Fine Jewellery">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="wishlist">
+
+<div id="site-header"></div>
+
+<section>
+  <div class="container-xl">
+    <div class="section-head left" style="margin-bottom:24px;">
+      <span class="eyebrow">Saved For Later</span>
+      <h2 class="section-title">Your Wishlist</h2>
+    </div>
+    <div class="grid-products" id="wishlistPageGrid"></div>
+    <div class="empty-state" id="wishlistPageEmpty" style="display:none;">
+      <i class="fa-regular fa-heart"></i>Your wishlist is empty.<br>
+      <a href="shop.html" class="btn-outline-ink btn-sm" style="margin-top:16px;">Explore the Collection</a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="js/utils.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/products.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/wishlist.js"></script>
+<script src="js/search.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

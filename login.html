@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In — Zeenat Fine Jewellery</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Sign in or create your Zeenat Fine Jewellery account to track orders, save your wishlist and checkout faster.">
+<meta property="og:title" content="Sign In — Zeenat Fine Jewellery">
+<meta property="og:description" content="Sign in or create your Zeenat Fine Jewellery account to track orders, save your wishlist and checkout faster.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zeenat Fine Jewellery">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login" style="background:var(--cream);">
+
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <a href="index.html" class="brand">ZEE<span>NAT</span></a>
+      <p style="font-size:12.5px;color:var(--ink-soft);margin-top:6px;">Fine Jewellery</p>
+    </div>
+
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="loginTab">Sign In</button>
+      <button class="auth-tab" id="signupTab">Create Account</button>
+    </div>
+
+    <!-- LOGIN -->
+    <form id="loginForm">
+      <div class="form-field">
+        <label for="loginEmail">Email Address</label>
+        <input type="email" id="loginEmail" required placeholder="you@example.com">
+        <div class="field-error"></div>
+      </div>
+      <div class="form-field">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required placeholder="••••••••">
+        <button type="button" class="toggle-pass"><i class="fa-regular fa-eye"></i></button>
+        <div class="field-error"></div>
+      </div>
+      <div class="form-row-between">
+        <label class="check-remember"><input type="checkbox" id="rememberMe"> Remember Me</label>
+        <a href="#" id="forgotPasswordLink">Forgot Password?</a>
+      </div>
+      <button type="submit" class="btn-gold btn-block">Sign In</button>
+    </form>
+
+    <!-- SIGNUP -->
+    <form id="signupForm" style="display:none;">
+      <div class="form-field">
+        <label for="signupName">Full Name</label>
+        <input type="text" id="signupName" required placeholder="Ayesha Khan">
+        <div class="field-error"></div>
+      </div>
+      <div class="form-field">
+        <label for="signupEmail">Email Address</label>
+        <input type="email" id="signupEmail" required placeholder="you@example.com">
+        <div class="field-error"></div>
+      </div>
+      <div class="form-field">
+        <label for="signupPassword">Password</label>
+        <input type="password" id="signupPassword" required placeholder="Minimum 6 characters">
+        <button type="button" class="toggle-pass"><i class="fa-regular fa-eye"></i></button>
+        <div class="pass-strength"><i id="passStrengthBar"></i></div>
+        <div class="field-error"></div>
+      </div>
+      <button type="submit" class="btn-gold btn-block" style="margin-top:6px;">Create Account</button>
+    </form>
+
+    <p class="auth-alt" id="authAltText">New to Zeenat? <a href="#" id="switchToSignup">Create an account</a></p>
+  </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/products.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/wishlist.js"></script>
+<script src="js/search.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('switchToSignup').addEventListener('click', (e) => {
+    e.preventDefault();
+    document.getElementById('signupTab').click();
+  });
+</script>
+</body>
+</html>
